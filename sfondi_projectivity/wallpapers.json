@@ -1,27 +1,45 @@
 [
   {
+    "location": "31911_Fullmetal_Alchemist_Broth",
+    "title": "31911_Fullmetal_Alchemist_Broth",
+    "author": "TMDB",
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/31911_Fullmetal_Alchemist_Broth.jpg"
+  },
+  {
+    "location": "1705_Fringe",
+    "title": "1705_Fringe",
+    "author": "TMDB",
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/1705_Fringe.jpg"
+  },
+  {
     "location": "59967_Looper__In_fuga_dal_passa",
     "title": "59967_Looper__In_fuga_dal_passa",
     "author": "TMDB",
     "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/59967_Looper__In_fuga_dal_passa.jpg"
   },
   {
-    "location": "263115_Logan__The_Wolverine",
-    "title": "263115_Logan__The_Wolverine",
+    "location": "46648_True_Detective",
+    "title": "46648_True_Detective",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/263115_Logan__The_Wolverine.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/46648_True_Detective.jpg"
   },
   {
-    "location": "300668_Annientamento",
-    "title": "300668_Annientamento",
+    "location": "17431_Moon",
+    "title": "17431_Moon",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/300668_Annientamento.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/17431_Moon.jpg"
   },
   {
-    "location": "43982_Line_of_Duty",
-    "title": "43982_Line_of_Duty",
+    "location": "137113_Edge_of_Tomorrow__Senza_d",
+    "title": "137113_Edge_of_Tomorrow__Senza_d",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/43982_Line_of_Duty.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/137113_Edge_of_Tomorrow__Senza_d.jpg"
+  },
+  {
+    "location": "42509_SteinsGate",
+    "title": "42509_SteinsGate",
+    "author": "TMDB",
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/42509_SteinsGate.jpg"
   },
   {
     "location": "396535_Train_to_Busan",
@@ -30,16 +48,16 @@
     "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/396535_Train_to_Busan.jpg"
   },
   {
-    "location": "1422_The_Departed__Il_bene_e_i",
-    "title": "1422_The_Departed__Il_bene_e_i",
+    "location": "220289_Coherence__Oltre_lo_spazi",
+    "title": "220289_Coherence__Oltre_lo_spazi",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/1422_The_Departed__Il_bene_e_i.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/220289_Coherence__Oltre_lo_spazi.jpg"
   },
   {
-    "location": "570670_Luomo_invisibile",
-    "title": "570670_Luomo_invisibile",
+    "location": "339403_Baby_Driver__Il_genio_del",
+    "title": "339403_Baby_Driver__Il_genio_del",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/570670_Luomo_invisibile.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/339403_Baby_Driver__Il_genio_del.jpg"
   },
   {
     "location": "56296_Orphan_Black",
@@ -48,22 +66,10 @@
     "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/56296_Orphan_Black.jpg"
   },
   {
-    "location": "61664_Sense8",
-    "title": "61664_Sense8",
+    "location": "46533_The_Americans",
+    "title": "46533_The_Americans",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/61664_Sense8.jpg"
-  },
-  {
-    "location": "64690_Drive",
-    "title": "64690_Drive",
-    "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/64690_Drive.jpg"
-  },
-  {
-    "location": "4977_Paprika__Sognando_un_sogn",
-    "title": "4977_Paprika__Sognando_un_sogn",
-    "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/4977_Paprika__Sognando_un_sogn.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/46533_The_Americans.jpg"
   },
   {
     "location": "782_Gattaca__La_porta_delluni",
@@ -72,51 +78,45 @@
     "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/782_Gattaca__La_porta_delluni.jpg"
   },
   {
-    "location": "1538_Collateral",
-    "title": "1538_Collateral",
+    "location": "31724_Code_Geass_Lelouch_of_the",
+    "title": "31724_Code_Geass_Lelouch_of_the",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/1538_Collateral.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/31724_Code_Geass_Lelouch_of_the.jpg"
   },
   {
-    "location": "10494_Perfect_Blue",
-    "title": "10494_Perfect_Blue",
+    "location": "63639_The_Expanse",
+    "title": "63639_The_Expanse",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/10494_Perfect_Blue.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/63639_The_Expanse.jpg"
   },
   {
-    "location": "17654_District_9",
-    "title": "17654_District_9",
+    "location": "63247_Westworld__Dove_tutto_\u00e8_c",
+    "title": "63247_Westworld__Dove_tutto_\u00e8_c",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/17654_District_9.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/63247_Westworld__Dove_tutto_\u00e8_c.jpg"
   },
   {
-    "location": "9693_I_figli_degli_uomini",
-    "title": "9693_I_figli_degli_uomini",
+    "location": "65249_Erased",
+    "title": "65249_Erased",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/9693_I_figli_degli_uomini.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/65249_Erased.jpg"
   },
   {
-    "location": "220289_Coherence__Oltre_lo_spazi",
-    "title": "220289_Coherence__Oltre_lo_spazi",
+    "location": "570670_Luomo_invisibile",
+    "title": "570670_Luomo_invisibile",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/220289_Coherence__Oltre_lo_spazi.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/570670_Luomo_invisibile.jpg"
   },
   {
-    "location": "69740_Ozark",
-    "title": "69740_Ozark",
+    "location": "264660_Ex_Machina",
+    "title": "264660_Ex_Machina",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/69740_Ozark.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/264660_Ex_Machina.jpg"
   },
   {
-    "location": "670_Old_Boy",
-    "title": "670_Old_Boy",
+    "location": "1972_Battlestar_Galactica",
+    "title": "1972_Battlestar_Galactica",
     "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/670_Old_Boy.jpg"
-  },
-  {
-    "location": "63646_Counterpart",
-    "title": "63646_Counterpart",
-    "author": "TMDB",
-    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/63646_Counterpart.jpg"
+    "url_img": "https://raw.githubusercontent.com/Fugazzina/LauncherBG/main/sfondi_projectivity/1972_Battlestar_Galactica.jpg"
   }
 ]
